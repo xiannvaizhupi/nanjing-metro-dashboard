@@ -3,7 +3,7 @@
     "city": "南京",
     "system": "南京地铁",
     "data_source": "南京地铁官方微博组件；南京地铁官方微博（新浪公开页）",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-13",
     "lines_count": 15,
     "lines": [
       {
@@ -97,7 +97,7 @@
         "type": "suburban"
       }
     ],
-    "fetched_at": "2026-12-12 01:09:52",
+    "fetched_at": "2026-12-13 00:05:46",
     "updated_at": "2026-03-23 10:12:44"
   },
   "daily_data": [
@@ -15257,6 +15257,31 @@
       },
       "source_url": "https://www.sina.cn/news/detail/5374863578760370.html",
       "published_at": "2026-12-11 09:00"
+    },
+    {
+      "date": "2026-12-11",
+      "total": 379.63,
+      "is_weekend": false,
+      "note": "",
+      "lines": {
+        "L1": 73.69,
+        "L2": 63.42,
+        "L3": 55.82,
+        "L4": 20.57,
+        "L5": 39.58,
+        "L6": 22.81,
+        "L7": 32.05,
+        "L10": 20.47,
+        "S1": 11.59,
+        "S2": 4.1,
+        "S3": 10.93,
+        "S6": 6.27,
+        "S7": 1.7,
+        "S8": 11.39,
+        "S9": 5.23
+      },
+      "source_url": "https://www.sina.cn/news/detail/5375232912916648.html",
+      "published_at": "2026-12-12 09:27"
     }
   ],
   "statistics": {
@@ -15268,6 +15293,6 @@
       "date": "2026-07-12",
       "value": 68.82
     },
-    "avg_daily": 325.3047
+    "avg_daily": 325.3812
   }
 }
