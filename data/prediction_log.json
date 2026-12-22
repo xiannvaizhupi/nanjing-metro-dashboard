@@ -1007,6 +1007,13 @@
       "upper_bound": 318.72,
       "model": "ridge-regression-v1",
       "generated_at": "2026-12-21 15:55:28"
+    },
+    "2026-12-21": {
+      "predicted_total": 352.62,
+      "lower_bound": 312.7,
+      "upper_bound": 392.54,
+      "model": "ridge-regression-v1",
+      "generated_at": "2026-12-22 15:58:19"
     }
   },
   "comparison": [
@@ -3956,12 +3963,24 @@
       "is_weekend": true,
       "model": "ridge-regression-v1",
       "compared_at": "2026-12-21 15:55:28"
+    },
+    {
+      "date": "2026-12-21",
+      "actual": 361.57,
+      "predicted": 352.62,
+      "error": 8.95,
+      "abs_error": 8.95,
+      "pct_error": 2.54,
+      "weekday": 0,
+      "is_weekend": false,
+      "model": "ridge-regression-v1",
+      "compared_at": "2026-12-22 15:58:19"
     }
   ],
   "stats": {
-    "total_comparisons": 254,
-    "mean_absolute_error": 21.55,
-    "mean_bias": -1.22,
-    "last_updated": "2026-12-21 15:55:28"
+    "total_comparisons": 255,
+    "mean_absolute_error": 21.5,
+    "mean_bias": -1.18,
+    "last_updated": "2026-12-22 15:58:19"
   }
 }
