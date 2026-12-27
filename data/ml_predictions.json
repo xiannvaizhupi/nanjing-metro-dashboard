@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26 15:50:13+0800",
+  "generated_at": "2026-12-27 13:55:57+0800",
   "model": {
     "name": "adaptive-time-series-ensemble",
     "version": "2.1.0",
@@ -2069,11 +2069,11 @@
   "forecasts": [
     {
       "date": "2026-12-26",
-      "predicted_total": 379.67,
-      "lower_bound": 341.57,
-      "upper_bound": 417.77,
+      "predicted_total": 379.64,
+      "lower_bound": 341.54,
+      "upper_bound": 417.74,
       "model_components": {
-        "ridge_prediction": 379.67,
+        "ridge_prediction": 379.64,
         "selected_weekday_baseline": 357.99,
         "baseline_name": "same-weekday-mean-4"
       },
@@ -2082,7 +2082,7 @@
         "is_weekend": true,
         "is_holiday": false,
         "is_holiday_eve": false,
-        "temperature_mean": -0.8,
+        "temperature_mean": -0.7,
         "precipitation": 0.0,
         "is_rainy": false,
         "is_heavy_rain": false,
@@ -2094,29 +2094,29 @@
       "line_forecasts": {
         "L1": {
           "line_name": "1号线",
-          "predicted_flow": 75.02,
-          "raw_prediction": 73.82,
-          "lower_bound": 66.31,
-          "upper_bound": 83.7,
-          "reconciliation_factor": 1.016113,
+          "predicted_flow": 75.01,
+          "raw_prediction": 73.81,
+          "lower_bound": 66.3,
+          "upper_bound": 83.69,
+          "reconciliation_factor": 1.01605,
           "model_strategy": "ridge-regression"
         },
         "L2": {
           "line_name": "2号线",
-          "predicted_flow": 67.89,
-          "raw_prediction": 66.81,
-          "lower_bound": 59.71,
-          "upper_bound": 76.07,
-          "reconciliation_factor": 1.016113,
+          "predicted_flow": 67.87,
+          "raw_prediction": 66.79,
+          "lower_bound": 59.69,
+          "upper_bound": 76.05,
+          "reconciliation_factor": 1.01605,
           "model_strategy": "ridge-regression"
         },
         "L3": {
           "line_name": "3号线",
           "predicted_flow": 55.95,
-          "raw_prediction": 55.06,
+          "raw_prediction": 55.07,
           "lower_bound": 48.38,
           "upper_bound": 63.52,
-          "reconciliation_factor": 1.016113,
+          "reconciliation_factor": 1.01605,
           "model_strategy": "ridge-recency-weighted-same-weekday-4-ensemble"
         },
         "L4": {
@@ -2125,25 +2125,25 @@
           "raw_prediction": 19.73,
           "lower_bound": 17.48,
           "upper_bound": 22.62,
-          "reconciliation_factor": 1.016113,
+          "reconciliation_factor": 1.01605,
           "model_strategy": "ridge-regression"
         },
         "L5": {
           "line_name": "5号线",
-          "predicted_flow": 44.59,
-          "raw_prediction": 43.88,
+          "predicted_flow": 44.58,
+          "raw_prediction": 43.87,
           "lower_bound": 39.44,
-          "upper_bound": 49.73,
-          "reconciliation_factor": 1.016113,
+          "upper_bound": 49.72,
+          "reconciliation_factor": 1.01605,
           "model_strategy": "ridge-regression"
         },
         "L6": {
           "line_name": "6号线",
-          "predicted_flow": 24.28,
-          "raw_prediction": 23.9,
-          "lower_bound": 17.48,
-          "upper_bound": 31.08,
-          "reconciliation_factor": 1.016113,
+          "predicted_flow": 24.29,
+          "raw_prediction": 23.91,
+          "lower_bound": 17.49,
+          "upper_bound": 31.09,
+          "reconciliation_factor": 1.01605,
           "model_strategy": "ridge-regression"
         },
         "L7": {
@@ -2152,7 +2152,7 @@
           "raw_prediction": 28.11,
           "lower_bound": 25.2,
           "upper_bound": 31.93,
-          "reconciliation_factor": 1.016113,
+          "reconciliation_factor": 1.01605,
           "model_strategy": "ridge-regression"
         },
         "L10": {
@@ -2160,17 +2160,17 @@
           "predicted_flow": 18.61,
           "raw_prediction": 18.32,
           "lower_bound": 15.98,
-          "upper_bound": 21.24,
-          "reconciliation_factor": 1.016113,
+          "upper_bound": 21.25,
+          "reconciliation_factor": 1.01605,
           "model_strategy": "ridge-same-weekday-mean-4-ensemble"
         },
         "S1": {
           "line_name": "S1号线",
           "predicted_flow": 10.91,
-          "raw_prediction": 10.73,
+          "raw_prediction": 10.74,
           "lower_bound": 9.38,
           "upper_bound": 12.43,
-          "reconciliation_factor": 1.016113,
+          "reconciliation_factor": 1.01605,
           "model_strategy": "ridge-regression"
         },
         "S2": {
@@ -2179,7 +2179,7 @@
           "raw_prediction": 4.25,
           "lower_bound": 3.29,
           "upper_bound": 5.34,
-          "reconciliation_factor": 1.016113,
+          "reconciliation_factor": 1.01605,
           "model_strategy": "ridge-recency-weighted-same-weekday-4-ensemble"
         },
         "S3": {
@@ -2188,7 +2188,7 @@
           "raw_prediction": 9.06,
           "lower_bound": 8.44,
           "upper_bound": 9.98,
-          "reconciliation_factor": 1.016113,
+          "reconciliation_factor": 1.01605,
           "model_strategy": "ridge-recency-weighted-same-weekday-4-ensemble"
         },
         "S6": {
@@ -2197,7 +2197,7 @@
           "raw_prediction": 5.83,
           "lower_bound": 4.71,
           "upper_bound": 7.13,
-          "reconciliation_factor": 1.016113,
+          "reconciliation_factor": 1.01605,
           "model_strategy": "ridge-regression"
         },
         "S7": {
@@ -2206,7 +2206,7 @@
           "raw_prediction": 1.44,
           "lower_bound": 1.28,
           "upper_bound": 1.65,
-          "reconciliation_factor": 1.016113,
+          "reconciliation_factor": 1.01605,
           "model_strategy": "ridge-regression"
         },
         "S8": {
@@ -2215,7 +2215,7 @@
           "raw_prediction": 9.92,
           "lower_bound": 9.04,
           "upper_bound": 11.13,
-          "reconciliation_factor": 1.016113,
+          "reconciliation_factor": 1.01605,
           "model_strategy": "ridge-regression"
         },
         "S9": {
@@ -2224,19 +2224,19 @@
           "raw_prediction": 2.79,
           "lower_bound": 1.89,
           "upper_bound": 3.78,
-          "reconciliation_factor": 1.016113,
+          "reconciliation_factor": 1.01605,
           "model_strategy": "ridge-recency-weighted-same-weekday-4-ensemble"
         }
       },
-      "line_forecast_sum": 379.67
+      "line_forecast_sum": 379.64
     },
     {
       "date": "2026-12-27",
-      "predicted_total": 325.97,
-      "lower_bound": 287.87,
-      "upper_bound": 364.07,
+      "predicted_total": 325.8,
+      "lower_bound": 287.7,
+      "upper_bound": 363.9,
       "model_components": {
-        "ridge_prediction": 325.97,
+        "ridge_prediction": 325.8,
         "selected_weekday_baseline": 309.48,
         "baseline_name": "same-weekday-mean-4"
       },
@@ -2245,68 +2245,68 @@
         "is_weekend": true,
         "is_holiday": false,
         "is_holiday_eve": false,
-        "temperature_mean": 0.7,
+        "temperature_mean": 1.2,
         "precipitation": 0.0,
         "is_rainy": false,
         "is_heavy_rain": false,
-        "lag_1": 379.67,
+        "lag_1": 379.64,
         "lag_7": 321.17,
-        "rolling_7": 364.95,
+        "rolling_7": 364.94,
         "weather_source": "weather_file"
       },
       "line_forecasts": {
         "L1": {
           "line_name": "1号线",
-          "predicted_flow": 61.52,
-          "raw_prediction": 61.42,
-          "lower_bound": 52.95,
-          "upper_bound": 70.11,
-          "reconciliation_factor": 1.001773,
+          "predicted_flow": 61.47,
+          "raw_prediction": 61.38,
+          "lower_bound": 52.89,
+          "upper_bound": 70.04,
+          "reconciliation_factor": 1.001403,
           "model_strategy": "ridge-regression"
         },
         "L2": {
           "line_name": "2号线",
-          "predicted_flow": 55.84,
-          "raw_prediction": 55.74,
-          "lower_bound": 47.77,
-          "upper_bound": 63.9,
-          "reconciliation_factor": 1.001773,
+          "predicted_flow": 55.71,
+          "raw_prediction": 55.63,
+          "lower_bound": 47.65,
+          "upper_bound": 63.77,
+          "reconciliation_factor": 1.001403,
           "model_strategy": "ridge-regression"
         },
         "L3": {
           "line_name": "3号线",
-          "predicted_flow": 48.79,
-          "raw_prediction": 48.7,
-          "lower_bound": 41.33,
-          "upper_bound": 56.25,
-          "reconciliation_factor": 1.001773,
+          "predicted_flow": 48.8,
+          "raw_prediction": 48.73,
+          "lower_bound": 41.34,
+          "upper_bound": 56.26,
+          "reconciliation_factor": 1.001403,
           "model_strategy": "ridge-recency-weighted-same-weekday-4-ensemble"
         },
         "L4": {
           "line_name": "4号线",
-          "predicted_flow": 16.68,
-          "raw_prediction": 16.65,
-          "lower_bound": 14.15,
-          "upper_bound": 19.22,
-          "reconciliation_factor": 1.001773,
+          "predicted_flow": 16.67,
+          "raw_prediction": 16.64,
+          "lower_bound": 14.13,
+          "upper_bound": 19.2,
+          "reconciliation_factor": 1.001403,
           "model_strategy": "ridge-regression"
         },
         "L5": {
           "line_name": "5号线",
-          "predicted_flow": 37.37,
-          "raw_prediction": 37.3,
-          "lower_bound": 32.3,
-          "upper_bound": 42.44,
-          "reconciliation_factor": 1.001773,
+          "predicted_flow": 37.33,
+          "raw_prediction": 37.28,
+          "lower_bound": 32.26,
+          "upper_bound": 42.4,
+          "reconciliation_factor": 1.001403,
           "model_strategy": "ridge-regression"
         },
         "L6": {
           "line_name": "6号线",
-          "predicted_flow": 23.13,
-          "raw_prediction": 23.09,
-          "lower_bound": 16.42,
-          "upper_bound": 29.83,
-          "reconciliation_factor": 1.001773,
+          "predicted_flow": 23.18,
+          "raw_prediction": 23.15,
+          "lower_bound": 16.48,
+          "upper_bound": 29.88,
+          "reconciliation_factor": 1.001403,
           "model_strategy": "ridge-regression"
         },
         "L7": {
@@ -2314,53 +2314,53 @@
           "predicted_flow": 25.09,
           "raw_prediction": 25.05,
           "lower_bound": 21.77,
-          "upper_bound": 28.41,
-          "reconciliation_factor": 1.001773,
+          "upper_bound": 28.4,
+          "reconciliation_factor": 1.001403,
           "model_strategy": "ridge-regression"
         },
         "L10": {
           "line_name": "10号线",
-          "predicted_flow": 15.74,
-          "raw_prediction": 15.72,
-          "lower_bound": 13.15,
-          "upper_bound": 18.34,
-          "reconciliation_factor": 1.001773,
+          "predicted_flow": 15.75,
+          "raw_prediction": 15.73,
+          "lower_bound": 13.16,
+          "upper_bound": 18.35,
+          "reconciliation_factor": 1.001403,
           "model_strategy": "ridge-same-weekday-mean-4-ensemble"
         },
         "S1": {
           "line_name": "S1号线",
           "predicted_flow": 10.23,
-          "raw_prediction": 10.21,
+          "raw_prediction": 10.22,
           "lower_bound": 8.73,
-          "upper_bound": 11.74,
-          "reconciliation_factor": 1.001773,
+          "upper_bound": 11.73,
+          "reconciliation_factor": 1.001403,
           "model_strategy": "ridge-regression"
         },
         "S2": {
           "line_name": "S2号线",
           "predicted_flow": 4.11,
-          "raw_prediction": 4.1,
+          "raw_prediction": 4.11,
           "lower_bound": 3.1,
           "upper_bound": 5.12,
-          "reconciliation_factor": 1.001773,
+          "reconciliation_factor": 1.001403,
           "model_strategy": "ridge-recency-weighted-same-weekday-4-ensemble"
         },
         "S3": {
           "line_name": "S3号线",
-          "predicted_flow": 8.47,
+          "predicted_flow": 8.46,
           "raw_prediction": 8.45,
-          "lower_bound": 7.71,
-          "upper_bound": 9.23,
-          "reconciliation_factor": 1.001773,
+          "lower_bound": 7.7,
+          "upper_bound": 9.22,
+          "reconciliation_factor": 1.001403,
           "model_strategy": "ridge-recency-weighted-same-weekday-4-ensemble"
         },
         "S6": {
           "line_name": "S6号线",
           "predicted_flow": 5.24,
-          "raw_prediction": 5.23,
+          "raw_prediction": 5.24,
           "lower_bound": 4.05,
           "upper_bound": 6.44,
-          "reconciliation_factor": 1.001773,
+          "reconciliation_factor": 1.001403,
           "model_strategy": "ridge-regression"
         },
         "S7": {
@@ -2369,16 +2369,16 @@
           "raw_prediction": 1.4,
           "lower_bound": 1.23,
           "upper_bound": 1.59,
-          "reconciliation_factor": 1.001773,
+          "reconciliation_factor": 1.001403,
           "model_strategy": "ridge-regression"
         },
         "S8": {
           "line_name": "S8号线",
           "predicted_flow": 9.06,
-          "raw_prediction": 9.04,
-          "lower_bound": 8.02,
+          "raw_prediction": 9.05,
+          "lower_bound": 8.03,
           "upper_bound": 10.09,
-          "reconciliation_factor": 1.001773,
+          "reconciliation_factor": 1.001403,
           "model_strategy": "ridge-regression"
         },
         "S9": {
@@ -2387,11 +2387,11 @@
           "raw_prediction": 3.28,
           "lower_bound": 2.36,
           "upper_bound": 4.22,
-          "reconciliation_factor": 1.001773,
+          "reconciliation_factor": 1.001403,
           "model_strategy": "ridge-recency-weighted-same-weekday-4-ensemble"
         }
       },
-      "line_forecast_sum": 325.97
+      "line_forecast_sum": 325.8
     }
   ]
 }
